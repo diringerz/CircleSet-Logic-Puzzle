@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.app-root {
+  min-height: 100vh;
+  background-color: #F3F2EF;
+  font-family: 'DM Sans', sans-serif;
+}
+
+main {
+  min-height: calc(100vh - 52px);
+}
+
+button {
+  font-family: 'DM Sans', sans-serif;
+}
+
+button:focus-visible {
+  outline: 2px solid #0A66C2;
+  outline-offset: 2px;
+}
+
+/* Smooth piece transitions */
+svg path {
+  transition: fill 0.15s ease, stroke 0.15s ease;
+}
