@@ -141,6 +141,20 @@ export default function HomePage({ onNavigate }) {
           How to Play →
         </button>
       </div>
+      <footer style={{
+        textAlign: "center",
+        padding: "16px",
+        fontSize: 13,
+        color: C.sub,
+        borderTop: `1px solid ${C.border ?? "#e5e7eb"}`,
+      }}>
+        Made by <a
+          href="https://www.linkedin.com/in/zachary-diringer-27b945265/"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{ fontWeight: 600, color: C.primary, textDecoration: "none" }}
+        >Zachary Diringer</a>
+      </footer>
     </div>
   );
 }
