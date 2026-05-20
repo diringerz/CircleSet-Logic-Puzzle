@@ -145,14 +145,14 @@ export default function HomePage({ onNavigate }) {
         textAlign: "center",
         padding: "16px",
         fontSize: 13,
-        color: C.sub,
-        borderTop: `1px solid ${C.border ?? "#e5e7eb"}`,
+        color: theme.colors.textSecondary,
+        borderTop: `1px solid ${theme.colors.border}`,
       }}>
         Made by <a
           href="https://www.linkedin.com/in/zachary-diringer-27b945265/"
           target="_blank"
           rel="noopener noreferrer"
-          style={{ fontWeight: 600, color: C.primary, textDecoration: "none" }}
+          style={{ fontWeight: 600, color: 'blue', textDecoration: "none" }}
         >Zachary Diringer</a>
       </footer>
     </div>
